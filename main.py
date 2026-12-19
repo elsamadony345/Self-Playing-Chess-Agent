@@ -48,7 +48,5 @@ for iteration in range(ITERATIONS):
             f"Positions: {len(game_samples)} | "
             f"Outcome: {game_samples[0][2]}"
         )
-print(len(samples))
-print(device)
-print("Game outcome:", samples[0][2])
-model = train(model, samples, epochs=EPOCHS_PER_ITERATION, device=device , optimizer=optimizer)
+    print("Total positions:", len(samples))
+    model = train(model, samples, epochs=EPOCHS_PER_ITERATION, device=device, optimizer=optimizer)

@@ -12,9 +12,9 @@ def encode_move(move: chess.Move , turn : bool):
         if(delta_f == 0  ):
             path_id = starting_square % 8 
         elif(delta_f == -1 ):
-            path_id = starting_square % 8 + 8 
+            path_id = starting_square % 8 + 7 
         elif(delta_f == 1):
-            path_id = starting_square% 8 + 14
+            path_id = starting_square% 8 + 15
         
         index = 4096 + path_id * 4 + promotion_id
     else:     
